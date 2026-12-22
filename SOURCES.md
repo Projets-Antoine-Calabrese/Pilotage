@@ -1,6 +1,6 @@
 # Provenance des fichiers copiés
 
-Généré par `scripts/sync.sh` le 2026-10-30. Ne pas modifier ces copies à la main.
+Généré par `scripts/sync.sh` le 2026-10-30. Ne pas modifier ces copies à la main : les corrections maison sont dans `scripts/corrections/`.
 
 | Source | Commit | Copié vers | Éléments | Licence |
 |---|---|---|---|---|
