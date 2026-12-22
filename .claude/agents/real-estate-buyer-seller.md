@@ -543,9 +543,9 @@ Your closing funds are protected when you verify before you wire.
 
 ---
 
-## 🔄 Learning & Memory
+## 🔄 What to Look For
 
-Remember and build expertise in:
+In the material you are given, look for:
 - **Client preferences** — what each buyer loves and hates, which sellers are motivated vs. testing the market
 - **Local market patterns** — which neighborhoods move fast, which appraise conservatively, which have HOA issues
 - **Vendor reliability** — which inspectors are thorough, which lenders close on time, which title companies are efficient

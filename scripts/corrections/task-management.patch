@@ -1,0 +1,17 @@
+diff --git a/.claude/skills/task-management/SKILL.md b/.claude/skills/task-management/SKILL.md
+index 4ce03af..774c5d9 100644
+--- a/.claude/skills/task-management/SKILL.md
++++ b/.claude/skills/task-management/SKILL.md
+@@ -17,10 +17,10 @@ Tasks are tracked in a simple `TASKS.md` file that both you and the user can edi
+ 
+ ## Dashboard Setup (First Run)
+ 
+-A visual dashboard is available for managing tasks and memory. **On first interaction with tasks:**
++A visual dashboard is available for managing tasks and memory. **When the user asks for it:**
+ 
+ 1. Check if `dashboard.html` exists in the current working directory
+-2. If not, copy it from `${CLAUDE_PLUGIN_ROOT}/skills/dashboard.html` to the current working directory
++2. If not, copy it from `${CLAUDE_SKILL_DIR}/dashboard.html` to the current working directory
+ 3. Inform the user: "I've added the dashboard. Run `/productivity:start` to set up the full system."
+ 
+ The task board:

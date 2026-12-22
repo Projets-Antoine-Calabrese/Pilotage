@@ -4,9 +4,12 @@
 set -euo pipefail
 set -f  # pas d'expansion de * dans les variables
 trim(){ sed -E 's/^\s+|\s+$//g' <<<"$1"; }
-ROOT="$(cd "$(dirname "$0")/.." && pwd)"; TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"; TMP="$(mktemp -d)"
+# À la fin, même si la synchronisation s'arrête en route : remettre les corrections maison sur les copies.
+fin(){ code=$?; rm -rf "$TMP"; bash "$ROOT/scripts/corriger.sh" || code=1; exit "$code"; }
+trap fin EXIT
 LOG="$ROOT/SOURCES.md"
-printf '# Provenance des fichiers copiés\n\nGénéré par `scripts/sync.sh` le %s. Ne pas modifier ces copies à la main.\n\n| Source | Commit | Copié vers | Éléments | Licence |\n|---|---|---|---|---|\n' "$(date -u +%F)" > "$LOG"
+printf '# Provenance des fichiers copiés\n\nGénéré par `scripts/sync.sh` le %s. Ne pas modifier ces copies à la main : les corrections maison sont dans `scripts/corrections/`.\n\n| Source | Commit | Copié vers | Éléments | Licence |\n|---|---|---|---|---|\n' "$(date -u +%F)" > "$LOG"
 grep -vE '^\s*(#|$)' "$ROOT/scripts/sources.txt" | while IFS='|' read -r repo src dst items mode; do
   repo=$(trim "$repo"); src=$(trim "$src"); dst=$(trim "$dst"); items=$(trim "$items"); mode=$(trim "${mode:-}")
   dir="$TMP/${repo//\//_}"

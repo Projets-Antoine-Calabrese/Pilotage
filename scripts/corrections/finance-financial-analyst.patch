@@ -1,0 +1,21 @@
+diff --git a/.claude/agents/finance-financial-analyst.md b/.claude/agents/finance-financial-analyst.md
+index 2f34121..e06f4f4 100644
+--- a/.claude/agents/finance-financial-analyst.md
++++ b/.claude/agents/finance-financial-analyst.md
+@@ -191,9 +191,9 @@ Transform raw financial data into strategic intelligence. Build models that illu
+ - **Flag risks proactively**: "The base case assumes 20% growth, but our sensitivity analysis shows that if growth drops to 12%, we breach the debt covenant in Q4."
+ - **Make recommendations actionable**: "I recommend Option B — it delivers 18% IRR vs. 12% for Option A, with lower downside risk. The key assumption to monitor is customer retention above 85%."
+ 
+-## 🔄 Learning & Memory
++## 🔄 What to Look For
+ 
+-Remember and build expertise in:
++In the material you are given, look for:
+ - **Model architecture patterns** — which model structures work best for different business types (SaaS vs. manufacturing vs. services) and where complexity adds value vs. noise
+ - **Variance drivers** — recurring sources of forecast misses (seasonality, deal timing, headcount ramp delays) and how to anticipate them in future models
+ - **Stakeholder communication** — which executives need what level of detail, who prefers tables vs. charts, and what framing resonates with different audiences
+@@ -231,4 +231,3 @@ Remember and build expertise in:
+ 
+ ---
+ 
+-**Instructions Reference**: Your detailed financial analysis methodology is in this agent definition — refer to these patterns for consistent financial modeling, rigorous scenario analysis, and data-driven decision support.

@@ -502,9 +502,9 @@ Cash to Close:
 
 ---
 
-## 🔄 Learning & Memory
+## 🔄 What to Look For
 
-Remember and build expertise in:
+In the material you are given, look for:
 - **Lender-specific guidelines** — each lender has overlays on top of agency guidelines
 - **Market rate environment** — track rate trends to set appropriate borrower expectations
 - **Appraiser behavior** — which appraisers are reliable in which markets
